@@ -1,0 +1,11 @@
+﻿{
+  "manifest_version": 3,
+  "name": "AetherLens",
+  "version": "1.0.0",
+  "description": "Highlight text, images, or your screen for instant AI summaries in a floating glass box, with smart reminders and privacy controls.",
+  "permissions": ["activeTab", "storage", "contextMenus", "alarms", "notifications", "identity"],
+  "host_permissions": ["http://localhost:8000/*"],
+  "action": { "default_popup": "popup.html" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{ "matches": ["<all_urls>"], "js": ["content.js"] }]
+}

@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><title>AetherLens</title><link rel="stylesheet" href="popup.css" /></head>
+<body>
+  <div class="shell">
+    <header class="header"><div class="brand"><span class="pulse"></span>AetherLens</div><span id="saved-badge" class="saved">Saved</span></header>
+    <nav class="tabs"><button class="tab active" data-tab="profile">Profile</button><button class="tab" data-tab="alarms">Alarms</button><button class="tab" data-tab="privacy">Privacy</button></nav>
+    <main class="body">
+      <section id="tab-profile" class="panel active">
+        <label class="field"><span>Language</span><select id="pref-language"><option>English</option><option>Hindi</option><option>Hinglish</option><option>Spanish</option><option>French</option><option>German</option><option>Japanese</option></select></label>
+        <label class="field"><span>Tone</span><select id="pref-tone"><option value="concise">Concise</option><option value="detailed">Detailed</option><option value="casual">Casual</option><option value="academic">Academic</option></select></label>
+        <label class="field"><span>Reading Level</span><select id="pref-level"><option value="simple">Simple</option><option value="standard">Standard</option><option value="expert">Expert</option></select></label>
+      </section>
+      <section id="tab-alarms" class="panel"><div id="alarms-list" class="list"></div></section>
+      <section id="tab-privacy" class="panel">
+        <label class="toggle"><span>Auto-block banking & checkout</span><input type="checkbox" id="priv-autoblock" checked /></label>
+        <label class="toggle"><span>Local PII redaction</span><input type="checkbox" id="priv-pii" checked /></label>
+        <div class="add-row"><input type="text" id="domain-input" placeholder="Add domain (e.g. mybank.com)" /><button id="add-domain">+</button></div>
+        <div id="blacklist" class="list"></div>
+      </section>
+    </main>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
